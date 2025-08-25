@@ -1,0 +1,4 @@
+2025-08-25 14:05:17,547 - ERROR - Student Bob skipped: Negative mark in Science
+2025-08-25 14:05:17,548 - ERROR - Student Charlie skipped: Invalid mark (>100) in Math
+2025-08-25 14:05:55,953 - ERROR - Student Vino skipped: Negative mark in Science
+2025-08-25 14:05:55,954 - ERROR - Student Liya skipped: Invalid mark (>100) in Math

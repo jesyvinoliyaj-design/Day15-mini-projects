@@ -1,0 +1,6 @@
+2025-08-25 14:14:09,751 - INFO - AUTH FAIL | user='john' | reason='Invalid username or password.' | attempt=1
+2025-08-25 14:14:34,009 - INFO - AUTH FAIL | user='john' | reason='Invalid username or password.' | attempt=2
+2025-08-25 14:14:34,554 - INFO - INPUT ERROR | reason='Username and password cannot be empty.' | attempt=3
+2025-08-25 14:14:34,555 - INFO - LOGIN BLOCKED | reason='Maximum login attempts (3) exceeded.' | time='2025-08-25T14:14:34.555162'
+2025-08-25 14:16:24,729 - INFO - AUTH FAIL | user='john' | reason='Invalid username or password.' | attempt=1
+2025-08-25 14:16:33,274 - INFO - AUTH FAIL | user='john' | reason='Invalid username or password.' | attempt=2

@@ -1,0 +1,4 @@
+2025-08-25 14:28:55,715 - ERROR - File sample.csv not found
+2025-08-25 14:29:29,874 - ERROR - Row error: ['Bob', 'thirty', 'bob@example.com'] -> Invalid Age: thirty
+2025-08-25 14:29:29,875 - ERROR - Row error: ['Charlie', '30', 'charlie[at]mail.com'] -> Invalid Email: charlie[at]mail.com
+2025-08-25 14:29:29,875 - ERROR - Row error: ['123', '22', 'test@mail.com'] -> Invalid Name: 123
